@@ -1,0 +1,99 @@
+.luxury-card {
+  display: flex;
+  max-width: 1000px;
+  margin: 50px auto;
+  background: #f9f9f9;
+
+  overflow: hidden;
+}
+
+.luxury-image {
+  width: 50%;
+  position: relative;
+}
+
+.luxury-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tag {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #caa64b;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.luxury-content {
+  width: 50%;
+  padding: 40px;
+}
+
+.location {
+  color: #caa64b;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: #caa64b;
+  margin: 10px 0;
+}
+
+.desc {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.features span {
+  display: inline-block;
+  background: #eaeaea;
+  padding: 6px 12px;
+  margin: 5px 5px 5px 0;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.benefit {
+  background: #f2ede3;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid #caa64b;
+  font-size: 14px;
+}
+
+.benefit p {
+  margin: 5px 0 0;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.from {
+  font-size: 12px;
+  color: #777;
+}
+
+.view-btn {
+  background: #caa64b;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  opacity: 0.9;
+}

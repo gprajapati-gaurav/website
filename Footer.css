@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f3ef;
+}
+
+/* Journal Section */
+.journal-section {
+  width: 85%;
+  margin: 60px auto;
+  background-color: white;
+}
+
+.journal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 40px;
+}
+
+.journal-header h5 {
+  color: #c49a4a;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.journal-header h2 {
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.journal-header a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Blog Grid */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.blog-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.blog-card .category {
+  color: #c49a4a;
+  font-size: 12px;
+  margin: 15px 0 5px;
+}
+
+.blog-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.blog-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Footer */
+.footer {
+  background: #e9e8e4;
+  padding: 60px 10%;
+  margin-top: 80px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer h5 {
+  color: #c49a4a;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #444;
+  margin: 4px 0;
+}
+
+.touch {
+  text-align: center;
+  color: #c49a4a;
+  font-weight: 500;
+  margin: 40px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 12px;
+  color: #777;
+}
+.images {
+ background-color: white;
+ display: flex;
+ align-items: center;
+ justify-content: space-around; 
+
+
+}
+
